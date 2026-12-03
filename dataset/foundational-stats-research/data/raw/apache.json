@@ -550,7 +550,7 @@
     "forum_url": null,
     "blog_url": null,
      "docs_url": "https://commons.apache.org/proper/commons-geometry/userguide/index.html"
-  }, 
+  },
   {
     "project": "Apache Commons Imaging",
     "slack_url": null,
@@ -591,5 +591,4 @@
     "blog_url": null,
     "docs_url": "https://commons.apache.org/proper/commons-jcs/getting_started/intro.html"
   }
-] 
-
+]
